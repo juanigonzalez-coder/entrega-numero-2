@@ -1,0 +1,184 @@
+/* === COLORES === */
+.fondo-naranja {
+  background-color: #FF914D;
+}
+
+.texto-naranja {
+  color: #FF914D;
+}
+
+.texto-negro {
+  color: black;
+}
+
+/* === ENCABEZADO (Flexbox) === */
+.encabezado {
+  padding: 0.5rem 0;
+}
+
+.barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.nombre {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.menu {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.enlace {
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.enlace:hover {
+  opacity: 0.8;
+}
+
+/* === CUERPO === */
+.texto-centro {
+  text-align: center;
+}
+
+.espacio-arriba {
+  margin-top: 3rem;
+}
+
+.espacio-abajo {
+  margin-bottom: 2rem;
+}
+
+.titulo {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.texto-grande {
+  font-size: 1.1rem;
+}
+
+/* === GALERÍA (Grid) === */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.imagen {
+  width: 100%;
+  height: auto;
+}
+
+.redonda {
+  border-radius: 0.5rem;
+}
+
+.sombra {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* === PIE (Flexbox) === */
+.pie {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem 0;
+  text-align: center;
+}
+
+/* === UTILIDADES === */
+.contenedor {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.sombra-suave {
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.fijo {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+}
+
+/* Page NOSOTROS */
+
+.nosotros-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  align-items: center;
+  gap: 2rem;
+  text-align: left;
+}
+
+/* Page INFO */
+
+.info-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.tarjeta {
+  background: #fff;
+  padding: 1.5rem;
+  text-align: left;
+}
+
+/* FORMULARIO */
+.formulario {
+  background: #fff;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: left;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.campo label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.campo input,
+.campo textarea {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 0.4rem;
+  font-size: 1rem;
+}
+
+.boton {
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 0.4rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: opacity 0.3s ease;
+}
+
+.boton:hover {
+  opacity: 0.85;
+}
